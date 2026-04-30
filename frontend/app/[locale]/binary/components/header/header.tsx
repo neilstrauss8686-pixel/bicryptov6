@@ -301,7 +301,7 @@ export default function Header({
             <span
               className="text-sm font-bold text-[#F7941D] dark:bg-clip-text dark:text-transparent dark:bg-linear-to-r dark:from-[#F7941D] dark:to-[#FF7A00]"
             >
-              {process.env.NEXT_PUBLIC_SITE_NAME || "Bicrypto"}
+              {process.env.NEXT_PUBLIC_SITE_NAME || "DeMourinho Crypto"}
             </span>
           </div>
         </div>

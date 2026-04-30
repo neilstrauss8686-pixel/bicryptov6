@@ -27,10 +27,12 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: process.env.NEXT_PUBLIC_SITE_NAME || "My App",
-    template: `%s - ${process.env.NEXT_PUBLIC_SITE_NAME || "My App"}`,
+    default: process.env.NEXT_PUBLIC_SITE_NAME || "DeMourinho Crypto",
+    template: `%s — ${process.env.NEXT_PUBLIC_SITE_NAME || "DeMourinho Crypto"}`,
   },
-  description: process.env.NEXT_PUBLIC_SITE_DESCRIPTION || "My App Description",
+  description:
+    process.env.NEXT_PUBLIC_SITE_DESCRIPTION ||
+    "DeMourinho Crypto — premium cryptocurrency exchange and trading platform.",
 };
 
 // Type for settings result with fallback flag

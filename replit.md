@@ -1,11 +1,15 @@
-# Bicrypto on Replit + Railway
+# DeMourinho Crypto (Bicrypto fork) on Replit + Railway
 
 ## What this project is
 
-Bicrypto v6.3.0 — a full cryptocurrency exchange platform (frontend +
-backend + 160-table MySQL schema). The backend is **shipped as compiled
-JavaScript** (no TypeScript source for the `src/` folder); the frontend is
-full Next.js source.
+**DeMourinho Crypto** is a rebranded fork of Bicrypto v6.3.0 — a full
+cryptocurrency exchange platform (frontend + backend + 160-table MySQL
+schema). The backend is **shipped as compiled JavaScript** (no TypeScript
+source for the `src/` folder); the frontend is full Next.js source.
+
+Brand assets live in env vars (`NEXT_PUBLIC_SITE_NAME`,
+`NEXT_PUBLIC_SITE_DESCRIPTION`) and in `frontend/app/globals.css` (emerald
+primary + deep slate dark mode + gold accent).
 
 Pre-existing layout:
 
@@ -90,7 +94,21 @@ What needs your own keys later:
 
 ## Recent changes (agent log)
 
-- 2026-04-30: Initial setup. Removed 110MB `zipFile.zip`, Windows Node
+- 2026-04-30 (b): Rebranded to **DeMourinho Crypto**. Updated
+  `frontend/lib/siteInfo.ts`, `frontend/app/[locale]/layout.tsx`, and
+  the four hardcoded fallbacks in `frontend/context/wallet.tsx`,
+  `frontend/components/partials/footer/user-footer.tsx`,
+  `frontend/app/[locale]/binary/components/header/header.tsx`,
+  `frontend/app/[locale]/(dashboard)/admin/page.tsx`. Repainted the
+  theme tokens in `frontend/app/globals.css` to an emerald primary + deep
+  slate dark mode + gold accent. Removed `.env` from `.gitignore` and
+  regenerated it with safe demo values via
+  `REPLIT_DEV_OVERWRITE=1 node scripts/replit-dev-env.js`. Improved the
+  stub backend to return roles array and settings array shape so the
+  frontend stops logging "Invalid roles data" / "Failed to fetch
+  settings". Added `LOCAL_SETUP.md` and `RAILWAY_AGENT_PROMPT.md` for
+  future AI agents.
+- 2026-04-30 (a): Initial setup. Removed 110MB `zipFile.zip`, Windows Node
   binary, and stray sql files. Installed Node 22 + pnpm. Configured
   `Frontend` workflow on port 5000. Added stub backend on port 4000.
   Patched `frontend/next.config.js` to allow `*.replit.dev` and

@@ -15,7 +15,7 @@ import { useSettings } from "@/hooks/use-settings";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 
-const siteName = process.env.NEXT_PUBLIC_SITE_NAME || "Bicrypto";
+const siteName = process.env.NEXT_PUBLIC_SITE_NAME || "DeMourinho Crypto";
 const siteDescription =
   process.env.NEXT_PUBLIC_SITE_DESCRIPTION ||
   "The most trusted cryptocurrency platform with advanced trading tools and secure storage.";

@@ -28,7 +28,7 @@ const PIXEL = Buffer.from(
 
 const STUB_SETTINGS = {
   // Minimum settings shape the frontend expects
-  site_name: "Bicrypto (dev)",
+  site_name: "DeMourinho Crypto (dev)",
   site_url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:5000",
   default_theme: "dark",
   default_language: "en",
@@ -60,8 +60,24 @@ const server = http.createServer((req, res) => {
   }
 
   if (url.startsWith("/api/settings")) {
+    // Frontend expects { settings: [{key,value}, ...], extensions: [...] }
     res.writeHead(200, { "Content-Type": "application/json" });
-    res.end(JSON.stringify(STUB_SETTINGS));
+    res.end(
+      JSON.stringify({
+        settings: Object.entries(STUB_SETTINGS).map(([key, value]) => ({
+          key,
+          value: typeof value === "object" ? JSON.stringify(value) : String(value),
+        })),
+        extensions: [],
+      })
+    );
+    return;
+  }
+
+  // Roles endpoint — middleware/auth.ts wants an array
+  if (url.startsWith("/api/auth/role")) {
+    res.writeHead(200, { "Content-Type": "application/json" });
+    res.end(JSON.stringify([]));
     return;
   }
 

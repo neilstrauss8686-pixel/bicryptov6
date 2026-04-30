@@ -18,7 +18,8 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # Environment files
-.env
+# NOTE: .env is intentionally COMMITTED for this demo deployment.
+# Replace every key in .env with real production values before going live.
 .env*.local
 
 # OS files

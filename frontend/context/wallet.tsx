@@ -14,7 +14,7 @@ import { useWalletStore } from "@/store/nft/wallet-store";
 const queryClient = new QueryClient();
 
 const metadata = {
-  name: process.env.NEXT_PUBLIC_SITE_NAME || 'Bicrypto',
+  name: process.env.NEXT_PUBLIC_SITE_NAME || 'DeMourinho Crypto',
   description: process.env.NEXT_PUBLIC_SITE_DESCRIPTION || 'Cryptocurrency Exchange Platform',
   url: typeof window !== 'undefined' ? window.location.origin : process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
   icons: [typeof window !== 'undefined' ? `${window.location.origin}/img/logo/logo.png` : 'https://avatars.githubusercontent.com/u/179229932?s=200&v=4'],

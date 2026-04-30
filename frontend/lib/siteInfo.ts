@@ -12,7 +12,8 @@ export const siteUrl = dev
   ? `http://localhost:${backendPort}`
   : process.env.NEXT_PUBLIC_SITE_URL || "http://localhost";
 
-export const siteName = process.env.NEXT_PUBLIC_SITE_NAME || "Bicrypto";
+export const siteName = process.env.NEXT_PUBLIC_SITE_NAME || "DeMourinho Crypto";
 
 export const siteDescription =
-  process.env.NEXT_PUBLIC_SITE_DESCRIPTION || "Bicrypto";
+  process.env.NEXT_PUBLIC_SITE_DESCRIPTION ||
+  "DeMourinho Crypto — premium cryptocurrency exchange and trading platform.";

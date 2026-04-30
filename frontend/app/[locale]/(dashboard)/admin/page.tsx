@@ -1116,7 +1116,7 @@ export default function AdminDashboard() {
             return {
               productId,
               name: ext?.name || (isCore ? "bicrypto" : "unknown"),
-              title: ext?.title || (isCore ? "Bicrypto Core" : productId),
+              title: ext?.title || (isCore ? "DeMourinho Core" : productId),
               currentVersion,
               latestVersion,
               hasUpdate: updateAvailable === true,
