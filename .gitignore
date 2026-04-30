@@ -93,6 +93,19 @@ frontend/components/(ext)/*/node_modules/
 git.js
 .cursorrules
 TODO.md
+
+# Replit + agent
+.local/state/
+.cache/
+.agents/
+
+# Workspace junk to never push to Railway
+zipFile.zip
+node-v*-win-x64/
+node-v*-darwin-*/
+node-v*-linux-*/
+_tmp_*
+*.tmp
 docs/patch-notes-data.json
 /docs/dist
 /docs/patch-notes

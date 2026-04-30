@@ -444,6 +444,18 @@ const nextConfig = {
     // ngrok tunnels
     '*.ngrok-free.dev',
     '*.ngrok.io',
+    // Replit dev tunnels (preview iframe)
+    '*.replit.dev',
+    '*.repl.co',
+    '*.riker.replit.dev',
+    '*.picard.replit.dev',
+    '*.kirk.replit.dev',
+    '*.janeway.replit.dev',
+    '*.spock.replit.dev',
+    '*.worf.replit.dev',
+    // Railway runtime domains
+    '*.up.railway.app',
+    '*.railway.app',
     // Add custom IPs from environment variable
     ...(process.env.NEXT_PUBLIC_ALLOWED_DEV_IPS
       ? process.env.NEXT_PUBLIC_ALLOWED_DEV_IPS.split(',').map(ip => ip.trim()).filter(Boolean)
